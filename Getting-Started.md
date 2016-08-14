@@ -6,7 +6,7 @@
 
 First things first. You need a github account. That part should be pretty straightforward. Once you have done that and confirmed your account through your registered email, you will get a screen that looks like this:
 
-[[https://github.com/rtrp/osu-transport/images/OpeningPageNewAccnt|alt=NewAccnt]]
+[[https://github.com/rtrp/osu-transport.wiki/images/OpeningPageNewAccnt|alt=NewAccnt]]
 
 Feel free to click the "read the guide" button and give that a read. I will try to cover as much as I can but I will surely miss a few things.
 
