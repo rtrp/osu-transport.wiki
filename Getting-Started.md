@@ -6,7 +6,7 @@
 
 First things first. You need a github account. That part should be pretty straightforward. Once you have done that and confirmed your account through your registered email, you will get a screen that looks like this:
 
-<img src="{{ site.url }}images/OpeningPageNewAccnt.png" height="375" width="600">
+[[images/OpeningPageNewAccnt.png]]
 
 Feel free to click the "read the guide" button and give that a read. I will try to cover as much as I can but I will surely miss a few things.
 
@@ -16,23 +16,23 @@ Once you have read the guide to your hearts content (yes it is a little long) go
 
 Go ahead and click on our organization. Now you'll get here:
 
-[[images/rtrpMainPage]]
+[[images/rtrpMainPage.png]]
 
 You'll notice that we have the security settings set so that we don't have any public members. We do that on purpose to keep people from adding things that we don't want on the page. So in order for you to get proper access to things, you'll need to get an invite from one of the admins. If you don't know who they are ask Tony, Doug, Jackson, or Dr. Palmer. If you don't know who they are, you probably won't get access.
 
 Once you do get an invitation it should look like so:
 
-[[images/newuserInvite]]
+[[images/newuserInvite.png]]
 
 Now you're in! Welcome to the club. Now lets get to the fun stuff.
 
 Go ahead and click on the "osu-transport" link under repositories. This page will show a directory listing of what the repository (repo) has - it's a lot like typing "ls -la" on the command line. Once you get here, you will need to "fork" the repo. This is done by clicking the fork button on the upper right corner of the screen.
 
-[[images/repoHome]]
+[[images/repoHome.png]]
 
 Once you have forked the repo, you will have your own personal copy of the rtrp/osu-transport repo to work on. It will take you to your fork and you can now clone the repo to your local machine.
 
-[[images/userFork]]
+[[images/userFork.png]]
 
 It's time to move to the command line. I told you we were going to get to the fun stuff right? Alright, here we go.
 
