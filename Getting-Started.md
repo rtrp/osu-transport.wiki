@@ -12,7 +12,7 @@ Feel free to click the "read the guide" button and give that a read. I will try 
 
 Once you have read the guide to your hearts content (yes it is a little long) go up into the search bar and search for "rtrp". On the left hand side of the screen, there is a table with options that read "Repositories, Code, Issues, Wikis, Users". Click on "Users". Our group page is the very first one. Should end up with something that looks like this:
 
-[[images/rtrpSearch]]
+[[images/rtrpSearch.png]]
 
 Go ahead and click on our organization. Now you'll get here:
 
