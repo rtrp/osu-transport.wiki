@@ -60,3 +60,5 @@ The `index.md` file in `/osu-transport/users/your.user.name/` should already exi
 Master branch is for...
 
 To make changes, change to the appropriate branch or create a new one.
+
+https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
