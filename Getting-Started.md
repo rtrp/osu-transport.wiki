@@ -36,7 +36,10 @@ Once you have forked the repo, you will have your own personal copy of the rtrp/
 
 It's time to move to the command line. I told you we were going to get to the fun stuff right? Alright, here we go.
 
-You will need to open a terminal prompt (terminal on MacOS, bash prompt in Windows Subsystem Linux, and native prompt for Linux) and move to a directory that you will want to work in. I like to work in a "/projects" folder so that's where the pictures will be.
+You will need to open a terminal prompt (terminal on MacOS, bash prompt in Windows Subsystem Linux, and native prompt for Linux) and move to a directory that you will want to work in. I like to work in a "/projects" folder....
+
+
+## Ignore everything past here for now - 
 
 The first command thing we will be doing is a "clone" of the repository to our local machine. Y
 
